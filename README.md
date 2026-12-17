@@ -1,5 +1,7 @@
 # ESP92/1
 
+![ESP-92-1](screenshot.png)
+
 **44-algorithm effect for Akai MPC**
 
 ESP92/1 is a stereo effect plugin for Akai MPC. It provides 44 algorithms across reverb, delay, EQ, dynamics, amp, pitch, modulation, and utility processing, inspired by the Ensoniq DP/4 and classic studio hardware.
